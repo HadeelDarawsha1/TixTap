@@ -1,0 +1,25 @@
+// Apply plugins at the top level
+plugins {
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+}
+
+// Configure repositories for all projects
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// Configure the build directories
+rootProject.buildDir = '../build'
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    evaluationDependsOn(':app')
+}
+
+// Define the clean task
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

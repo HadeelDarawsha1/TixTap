@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177217573183",
+    "project_id": "chat-26d88",
+    "storage_bucket": "chat-26d88.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177217573183:android:070c447defee57c945c38a",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBo5_b0uj4ru43TtOjoSdrtW_ES98-pPEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

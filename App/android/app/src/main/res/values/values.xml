@@ -1,0 +1,9 @@
+<resources>
+    <!-- <string name="default_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID</string> -->
+    <string name="firebase_database_url" translatable="false">https://chat-26d88.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">177217573183</string>
+    <string name="google_api_key" translatable="false">AIzaSyBo5_b0uj4ru43TtOjoSdrtW_ES98-pPEk</string>
+    <string name="google_app_id" translatable="false">1:177217573183:android:070c447defee57c945c38a</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBo5_b0uj4ru43TtOjoSdrtW_ES98-pPEk</string>
+    <string name="project_id" translatable="false">chat-26d88</string>
+</resources>
